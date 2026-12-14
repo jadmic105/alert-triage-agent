@@ -1,0 +1,17 @@
+{
+  "alert_id": "ALR-1001",
+  "source": "entra-id",
+  "rule_name": "Risky sign-in after MFA push denials",
+  "timestamp": "2026-12-10T14:02:11Z",
+  "user": "j.rivera",
+  "src_ip": "203.0.113.45",
+  "hostname": "fin-lt-0412",
+  "country": "RO",
+  "user_agent": "python-requests/2.31",
+  "description": "Sign-in succeeded after repeated MFA denials",
+  "raw": {
+    "mfa_denied_count": 7,
+    "result": "success",
+    "app": "Office 365"
+  }
+}

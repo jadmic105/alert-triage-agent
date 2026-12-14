@@ -1,0 +1,48 @@
+{
+  "203.0.113.45": {
+    "abuse_score": 92,
+    "categories": [
+      "brute-force",
+      "credential-stuffing"
+    ],
+    "tor_exit": true,
+    "asn": "AS64500 Example Hosting",
+    "country": "RO"
+  },
+  "192.0.2.77": {
+    "abuse_score": 40,
+    "categories": [
+      "residential-proxy"
+    ],
+    "tor_exit": false,
+    "asn": "AS64501 Example Broadband",
+    "country": "CA"
+  },
+  "192.0.2.200": {
+    "abuse_score": 85,
+    "categories": [
+      "phishing-infrastructure"
+    ],
+    "tor_exit": false,
+    "asn": "AS64502 Example VPS",
+    "country": "NL"
+  },
+  "198.51.100.20": {
+    "abuse_score": 0,
+    "categories": [],
+    "tor_exit": false,
+    "asn": "AS64496 Corp Network",
+    "country": "DE",
+    "corporate_egress": true
+  },
+  "203.0.113.99": {
+    "abuse_score": 88,
+    "categories": [
+      "scanner",
+      "brute-force"
+    ],
+    "tor_exit": false,
+    "asn": "AS64503 Example Cloud",
+    "country": "SG"
+  }
+}

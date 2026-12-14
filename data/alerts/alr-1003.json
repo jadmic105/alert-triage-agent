@@ -1,0 +1,15 @@
+{
+  "alert_id": "ALR-1003",
+  "source": "entra-id",
+  "rule_name": "Sign-in from unfamiliar country",
+  "timestamp": "2026-12-10T08:15:30Z",
+  "user": "a.patel",
+  "src_ip": "198.51.100.20",
+  "country": "DE",
+  "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_5)",
+  "description": "First sign-in from DE in 90 days",
+  "raw": {
+    "result": "success",
+    "app": "AWS SSO"
+  }
+}

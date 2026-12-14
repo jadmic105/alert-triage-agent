@@ -1,0 +1,12 @@
+{
+  "fin-lt-0412": {
+    "owner": "j.rivera",
+    "criticality": "medium",
+    "environment": "corp-endpoint"
+  },
+  "build-runner-02": {
+    "owner": "platform-team",
+    "criticality": "high",
+    "environment": "production-ci"
+  }
+}

@@ -1,0 +1,34 @@
+# Response action policy. The model never sees this file and cannot change it.
+
+# Below this confidence, no action runs or queues; the case goes to an analyst.
+min_confidence_for_actions: 0.6
+
+# Low-impact actions that may run without a human.
+auto_execute:
+  - add_to_watchlist
+  - notify_user
+
+# Actions that wait in the approval queue. Destructive actions must be here;
+# the loader refuses to start if one is listed under auto_execute.
+require_approval:
+  - revoke_sessions
+  - disable_user
+  - block_ip
+
+# Pending approvals expire; an expired action needs a fresh triage.
+approval_ttl_minutes: 240
+
+max_actions_per_case: 3
+
+# Never touched by automation, even with approval. Use a runbook for these.
+protected_accounts:
+  - admin-breakglass
+  - svc-backup
+  - svc-ci-deploy
+
+# Never blocked: internal ranges and the corporate VPN egress.
+protected_ip_ranges:
+  - 10.0.0.0/8
+  - 172.16.0.0/12
+  - 192.168.0.0/16
+  - 198.51.100.0/24

@@ -1,0 +1,69 @@
+{
+  "j.rivera": {
+    "department": "Finance",
+    "title": "Financial Analyst",
+    "privileged": false,
+    "account_type": "human",
+    "usual_countries": [
+      "US"
+    ],
+    "known_user_agents": [
+      "Windows NT 10.0",
+      "iPhone"
+    ],
+    "mfa_method": "push"
+  },
+  "a.patel": {
+    "department": "Cloud Platform",
+    "title": "Cloud Engineer",
+    "privileged": true,
+    "account_type": "human",
+    "usual_countries": [
+      "US"
+    ],
+    "known_user_agents": [
+      "Macintosh"
+    ],
+    "mfa_method": "fido2",
+    "note": "Traveling to Berlin office this week"
+  },
+  "m.okafor": {
+    "department": "Marketing",
+    "title": "Content Lead",
+    "privileged": false,
+    "account_type": "human",
+    "usual_countries": [
+      "US"
+    ],
+    "known_user_agents": [
+      "Windows NT 10.0"
+    ],
+    "mfa_method": "push"
+  },
+  "d.nguyen": {
+    "department": "HR",
+    "title": "HR Generalist",
+    "privileged": false,
+    "account_type": "human",
+    "usual_countries": [
+      "US"
+    ],
+    "known_user_agents": [
+      "Macintosh"
+    ],
+    "mfa_method": "push"
+  },
+  "svc-ci-deploy": {
+    "department": "Engineering",
+    "title": "CI/CD deploy service account",
+    "privileged": true,
+    "account_type": "service",
+    "usual_countries": [
+      "US"
+    ],
+    "known_user_agents": [
+      "github-actions"
+    ],
+    "mfa_method": "none"
+  }
+}

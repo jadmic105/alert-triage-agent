@@ -1,0 +1,13 @@
+{
+  "alert_id": "ALR-1002",
+  "source": "entra-id",
+  "rule_name": "Password spray from single IP",
+  "timestamp": "2026-12-10T13:40:00Z",
+  "src_ip": "203.0.113.45",
+  "country": "RO",
+  "description": "Failed sign-ins across many accounts",
+  "raw": {
+    "failed_attempts": 140,
+    "distinct_users": 38
+  }
+}

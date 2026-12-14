@@ -1,0 +1,15 @@
+{
+  "alert_id": "ALR-1004",
+  "source": "okta",
+  "rule_name": "New device and location",
+  "timestamp": "2026-12-10T19:22:05Z",
+  "user": "m.okafor",
+  "src_ip": "192.0.2.77",
+  "country": "CA",
+  "user_agent": "Mozilla/5.0 (X11; Linux x86_64)",
+  "description": "Sign-in from a device not seen before",
+  "raw": {
+    "result": "success",
+    "app": "Salesforce"
+  }
+}
